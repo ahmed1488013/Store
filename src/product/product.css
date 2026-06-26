@@ -1,0 +1,77 @@
+.product-display .card {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Ensures card takes full height */
+  cursor: pointer;
+}
+
+.card img {
+  max-width: 100%;
+  height: 200px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.card-title,
+.card-text {
+  margin-bottom: 10px;
+}
+.card-title {
+  font-size: 2;
+}
+
+.card-text {
+  font-size: 14px;
+}
+
+.card button {
+  margin-top: auto;
+  width: 100%;
+}
+.filter {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 10px;
+  flex-wrap: wrap;
+}
+.filter span {
+  padding: 10px 15px;
+  /* text-transform: capitalize; */
+  cursor: pointer;
+}
+.product-display .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.product-display .col-sm-6,
+.product-display .col-md-4,
+.product-display .col-lg-3 {
+  display: flex;
+  justify-content: center; /* Center the cards horizontally */
+}
+
+.product-display .card {
+  width: 100%; /* Ensures the card takes full width inside the column */
+  display: flex;
+  flex-direction: column;
+  max-height: 500px; /* Optional: max height for cards */
+}
+
+@media (min-width: 1220px) {
+  .my-card {
+    width: 23% !important;
+  }
+}
+.css-1vscx9z {
+  width: 100%;
+}

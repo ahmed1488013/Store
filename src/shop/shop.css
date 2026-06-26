@@ -1,0 +1,100 @@
+/* التنسيق العام للصفحة */
+.shop {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* عنوان الصفحة */
+  .shop-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  /* تنسيق حالة السلة الفارغة */
+  .empty-cart {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #888;
+    margin-top: 50px;
+  }
+  
+  /* تنسيق العناصر داخل السلة */
+  .cart-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  /* تنسيق كل عنصر داخل السلة */
+  .cart-item {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  /* تأثير عند التمرير فوق العنصر */
+  .cart-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* تنسيق الصورة */
+  .cart-item-image {
+    width: 100%;
+    height: 200px;
+    border-bottom: 2px solid #ddd;
+  }
+  
+  /* تنسيق تفاصيل المنتج */
+  .item-details {
+    padding: 15px;
+  }
+  
+  /* عنوان المنتج */
+  .item-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+  }
+  
+  /* سعر المنتج */
+  .item-price {
+    font-size: 1rem;
+    color: #f44336;
+    margin-top: 10px;
+  }
+  
+  /* زر متابعة الدفع */
+  .checkout-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+  }
+  
+  /* تغيير لون الزر عند التمرير */
+  .checkout-button:hover {
+    background-color: #45a049;
+  }
+  
+  /* تنسيق الرابط عند الضغط على الزر */
+  .checkout-button:focus {
+    outline: none;
+  }
+  

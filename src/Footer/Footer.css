@@ -1,0 +1,47 @@
+/* الخلفية الأساسية */
+.footer {
+    background-color: #141414; /* خلفية داكنة بجمالية */
+    color: #f5f5f5; /* لون النصوص */
+    padding: 2rem 0;
+  }
+  
+  /* أيقونات السوشيال ميديا */
+  .footer-icons .icon-link {
+    margin: 0 10px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+  
+  .footer-icons img.social-icon {
+    width: 32px; /* حجم أكبر للأيقونات */
+    height: 32px;
+    filter: grayscale(100%) brightness(1.8);
+  }
+  
+  .footer-icons .icon-link:hover img.social-icon {
+    filter: brightness(2) sepia(1) hue-rotate(190deg); /* تأثير لوني عند التمرير */
+    transform: scale(1.1); /* تكبير طفيف عند التمرير */
+  }
+  
+  /* روابط الفوتر */
+  .footer-links {
+    gap: 10px; /* تباعد أفضل بين الروابط */
+  }
+  
+  .footer-links a {
+    color: #bbbbbb; /* لون رمادي خفيف للروابط */
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .footer-links a:hover {
+    color: #ffffff; /* لون أبيض عند التمرير */
+  }
+  
+  /* حقوق الطبع والنشر */
+  .copyRight-text {
+    font-size: 0.85rem;
+    color: #777777;
+    margin-top: 1.5rem;
+  }
+  
